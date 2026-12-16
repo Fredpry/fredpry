@@ -47,7 +47,7 @@ CortexMine gives teams source-grounded answers and AI workers inside real workfl
 - [AI Won't Moderate Your User Interview (Yet) — But It Transforms the Prep](https://fryderykpryjma.com/en/blog/ai-moderated-ux-research-reality/) <sub>· Jul 2026</sub>
 - [Software Is Knowledge Transfer First, Code Second](https://fryderykpryjma.com/en/blog/software-is-knowledge-transfer-first-code-second/) <sub>· Jul 2026</sub>
 - [Knowledge Transfer in Software Development Discovery](https://fryderykpryjma.com/en/blog/knowledge-transfer-in-software-development-discovery/) <sub>· Dec 2025</sub>
-- [Start in industrial PhD journey](https://fryderykpryjma.com/en/blog/start-in-industrial-phd-journey/) <sub>· Nov 2025</sub>
+- [Starting an Industrial PhD in DesignOps](https://fryderykpryjma.com/en/blog/start-in-industrial-phd-journey/) <sub>· Nov 2025</sub>
 <!-- BLOG:END -->
 
 <sub>Synced daily from <a href="https://fryderykpryjma.com/en/blog/">fryderykpryjma.com</a> by a GitHub Action.</sub>
